@@ -4,7 +4,7 @@ name: AUTO-PILOT
 # Полностью offline (ЯРУС 0): не нужны ни ключи, ни z-ai — только Python + Pillow.
 on:
   schedule:
-    - cron: "21 4 * * *" # ежедневно 04:21 UTC — в стороне от пика
+    - cron: "49 6 * * *" # ежедневно 04:21 UTC — в стороне от пика
   workflow_dispatch: {}
 
 permissions:
