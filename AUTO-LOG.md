@@ -30,3 +30,4 @@
 | 2026-11-30T15:35 | рассвет в горах, туман в долине | mountains | offline | 1 | **7.69** | ✅ pass | [pipeline_best.png](demo/auto/2026-11-30/pipeline_best.png) |
 | 2026-12-01T22:44 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-01/pipeline_best.png) |
 | 2026-12-04T15:25 | станция метро будущего, бирюзовая подсветка | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-04/pipeline_best.png) |
+| 2026-12-05T15:57 | rooftop garden at sunset over the city | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-05/pipeline_best.png) |
