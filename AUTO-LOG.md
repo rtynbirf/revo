@@ -32,3 +32,4 @@
 | 2026-12-04T15:25 | станция метро будущего, бирюзовая подсветка | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-04/pipeline_best.png) |
 | 2026-12-05T15:57 | rooftop garden at sunset over the city | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-05/pipeline_best.png) |
 | 2026-12-06T15:59 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-06/pipeline_best.png) |
+| 2026-12-07T20:16 | underground karaoke club, magenta neon, crowd silhouettes | karaoke | offline | 2 | **7.5** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-07/pipeline_best.png) |
