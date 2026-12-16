@@ -30,3 +30,13 @@
 | 2026-11-30T15:35 | рассвет в горах, туман в долине | mountains | offline | 1 | **7.69** | ✅ pass | [pipeline_best.png](demo/auto/2026-11-30/pipeline_best.png) |
 | 2026-12-01T22:44 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-01/pipeline_best.png) |
 | 2026-12-04T15:25 | станция метро будущего, бирюзовая подсветка | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-04/pipeline_best.png) |
+| 2026-12-05T15:57 | rooftop garden at sunset over the city | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-05/pipeline_best.png) |
+| 2026-12-06T15:59 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-06/pipeline_best.png) |
+| 2026-12-07T20:16 | underground karaoke club, magenta neon, crowd silhouettes | karaoke | offline | 2 | **7.5** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-07/pipeline_best.png) |
+| 2026-12-08T19:07 | неоновый мегаполис после дождя, отражения в асфальте | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-08/pipeline_best.png) |
+| 2026-12-09T21:47 | cozy reading room at dawn, warm lamp light | cozy-room | offline | 2 | **7.68** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-09/pipeline_best.png) |
+| 2026-12-10T23:36 | рассвет в горах, туман в долине | mountains | offline | 1 | **7.69** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-10/pipeline_best.png) |
+| 2026-12-11T23:57 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-11/pipeline_best.png) |
+| 2026-12-12T22:47 | космическая станция над кольцом астероидов | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-12/pipeline_best.png) |
+| 2026-12-13T22:20 | forest cabin in morning fog, warm window light | cabin | offline | 2 | **8.16** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-13/pipeline_best.png) |
+| 2026-12-16T02:40 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-16/pipeline_best.png) |
