@@ -1,0 +1,14 @@
+{
+  "date_utc": "2026-12-05T15:57:23+00:00",
+  "task": "rooftop garden at sunset over the city",
+  "brain": "cyber-city",
+  "backend": "offline",
+  "attempts": 1,
+  "best_attempt": 1,
+  "score": 7.98,
+  "pass": true,
+  "verdicts": [],
+  "pipeline": "demo/auto/2026-12-05/pipeline_best.png",
+  "skeleton": "demo/auto/2026-12-05/skeleton.png",
+  "layout_elements": 5
+}
