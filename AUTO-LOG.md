@@ -39,4 +39,4 @@
 | 2026-12-11T23:57 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-11/pipeline_best.png) |
 | 2026-12-12T22:47 | космическая станция над кольцом астероидов | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-12/pipeline_best.png) |
 | 2026-12-13T22:20 | forest cabin in morning fog, warm window light | cabin | offline | 2 | **8.16** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-13/pipeline_best.png) |
-| 2026-12-16T02:40 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-16/pipeline_best.png) |
+| 2026-12-16T17:38 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-16/pipeline_best.png) |
