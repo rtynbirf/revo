@@ -40,3 +40,4 @@
 | 2026-12-12T22:47 | космическая станция над кольцом астероидов | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-12/pipeline_best.png) |
 | 2026-12-13T22:20 | forest cabin in morning fog, warm window light | cabin | offline | 2 | **8.16** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-13/pipeline_best.png) |
 | 2026-12-16T17:38 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-16/pipeline_best.png) |
+| 2026-12-17T13:50 | underground karaoke club, magenta neon, crowd silhouettes | karaoke | offline | 2 | **7.5** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-17/pipeline_best.png) |
