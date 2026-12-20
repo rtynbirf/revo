@@ -43,3 +43,4 @@
 | 2026-12-17T13:50 | underground karaoke club, magenta neon, crowd silhouettes | karaoke | offline | 2 | **7.5** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-17/pipeline_best.png) |
 | 2026-12-18T13:27 | неоновый мегаполис после дождя, отражения в асфальте | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-18/pipeline_best.png) |
 | 2026-12-19T12:49 | cozy reading room at dawn, warm lamp light | cozy-room | offline | 2 | **7.68** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-19/pipeline_best.png) |
+| 2026-12-20T12:54 | рассвет в горах, туман в долине | mountains | offline | 1 | **7.69** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-20/pipeline_best.png) |
