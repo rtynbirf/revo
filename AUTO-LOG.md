@@ -46,3 +46,4 @@
 | 2026-12-20T12:54 | рассвет в горах, туман в долине | mountains | offline | 1 | **7.69** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-20/pipeline_best.png) |
 | 2026-12-21T16:19 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-21/pipeline_best.png) |
 | 2026-12-22T14:40 | космическая станция над кольцом астероидов | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-22/pipeline_best.png) |
+| 2026-12-23T14:26 | forest cabin in morning fog, warm window light | cabin | offline | 2 | **8.16** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-23/pipeline_best.png) |
