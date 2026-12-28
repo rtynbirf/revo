@@ -51,3 +51,4 @@
 | 2026-12-25T14:21 | rooftop garden at sunset over the city | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-25/pipeline_best.png) |
 | 2026-12-26T13:46 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-26/pipeline_best.png) |
 | 2026-12-27T14:02 | underground karaoke club, magenta neon, crowd silhouettes | karaoke | offline | 2 | **7.5** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-27/pipeline_best.png) |
+| 2026-12-28T17:18 | неоновый мегаполис после дождя, отражения в асфальте | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-28/pipeline_best.png) |
