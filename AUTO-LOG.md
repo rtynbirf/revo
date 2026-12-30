@@ -39,4 +39,17 @@
 | 2026-12-11T23:57 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-11/pipeline_best.png) |
 | 2026-12-12T22:47 | космическая станция над кольцом астероидов | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-12/pipeline_best.png) |
 | 2026-12-13T22:20 | forest cabin in morning fog, warm window light | cabin | offline | 2 | **8.16** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-13/pipeline_best.png) |
-| 2026-12-16T02:40 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-16/pipeline_best.png) |
+| 2026-12-16T17:38 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-16/pipeline_best.png) |
+| 2026-12-17T13:50 | underground karaoke club, magenta neon, crowd silhouettes | karaoke | offline | 2 | **7.5** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-17/pipeline_best.png) |
+| 2026-12-18T13:27 | неоновый мегаполис после дождя, отражения в асфальте | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-18/pipeline_best.png) |
+| 2026-12-19T12:49 | cozy reading room at dawn, warm lamp light | cozy-room | offline | 2 | **7.68** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-19/pipeline_best.png) |
+| 2026-12-20T12:54 | рассвет в горах, туман в долине | mountains | offline | 1 | **7.69** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-20/pipeline_best.png) |
+| 2026-12-21T16:19 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-21/pipeline_best.png) |
+| 2026-12-22T14:40 | космическая станция над кольцом астероидов | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-22/pipeline_best.png) |
+| 2026-12-23T14:26 | forest cabin in morning fog, warm window light | cabin | offline | 2 | **8.16** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-23/pipeline_best.png) |
+| 2026-12-24T14:26 | станция метро будущего, бирюзовая подсветка | space | offline | 1 | **7.57** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-24/pipeline_best.png) |
+| 2026-12-25T14:21 | rooftop garden at sunset over the city | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-25/pipeline_best.png) |
+| 2026-12-26T13:46 | ночной дата-центр на 10000 GPU, инженер в оранжевом жилете | datacenter | offline | 1 | **8.04** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-26/pipeline_best.png) |
+| 2026-12-27T14:02 | underground karaoke club, magenta neon, crowd silhouettes | karaoke | offline | 2 | **7.5** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-27/pipeline_best.png) |
+| 2026-12-28T17:18 | неоновый мегаполис после дождя, отражения в асфальте | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-28/pipeline_best.png) |
+| 2026-12-29T15:28 | cozy reading room at dawn, warm lamp light | cozy-room | offline | 2 | **7.68** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-29/pipeline_best.png) |
