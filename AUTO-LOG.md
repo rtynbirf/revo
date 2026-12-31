@@ -54,3 +54,4 @@
 | 2026-12-28T17:18 | неоновый мегаполис после дождя, отражения в асфальте | cyber-city | offline | 1 | **7.98** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-28/pipeline_best.png) |
 | 2026-12-29T15:28 | cozy reading room at dawn, warm lamp light | cozy-room | offline | 2 | **7.68** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-29/pipeline_best.png) |
 | 2026-12-30T14:45 | рассвет в горах, туман в долине | mountains | offline | 1 | **7.69** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-30/pipeline_best.png) |
+| 2026-12-31T14:56 | product studio shot of a vintage microphone | studio | offline | 2 | **7.76** | ✅ pass | [pipeline_best.png](demo/auto/2026-12-31/pipeline_best.png) |
