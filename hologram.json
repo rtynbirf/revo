@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "revo",
@@ -398,6 +398,30 @@
    "desc": "КНИГА ДОКТРИНЫ",
    "lang": "Python",
    "cluster": ""
+  },
+  {
+   "name": "index",
+   "desc": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "invariant-manifest",
+   "desc": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "kb",
+   "desc": "Знания дома: канон-тексты, гайды, досье — место по канону §4",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "polimat-hub",
+   "desc": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты.",
+   "lang": "Python",
+   "cluster": "HUB"
   },
   {
    "name": "polimat-task174",
